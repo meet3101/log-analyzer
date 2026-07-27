@@ -1,0 +1,13 @@
+Jul 27 10:15:01 server sshd[1234]: Failed password for invalid user admin from 192.168.1.50 port 54321 ssh2
+Jul 27 10:15:03 server sshd[1234]: Failed password for invalid user admin from 192.168.1.50 port 54322 ssh2
+Jul 27 10:15:05 server sshd[1234]: Failed password for invalid user root from 192.168.1.50 port 54323 ssh2
+Jul 27 10:15:07 server sshd[1234]: Failed password for invalid user root from 192.168.1.50 port 54324 ssh2
+Jul 27 10:15:09 server sshd[1234]: Failed password for invalid user test from 192.168.1.50 port 54325 ssh2
+Jul 27 10:16:01 server sshd[1235]: Accepted password for meet from 192.168.1.20 port 51000 ssh2
+Jul 27 10:17:15 server sudo: meet : TTY=pts/0 ; PWD=/home/meet ; USER=root ; COMMAND=/bin/systemctl restart nginx
+Jul 27 10:20:01 server sshd[1236]: Failed password for invalid user oracle from 10.0.0.99 port 60001 ssh2
+Jul 27 10:20:03 server sshd[1236]: Failed password for invalid user oracle from 10.0.0.99 port 60002 ssh2
+Jul 27 10:20:05 server sshd[1236]: Failed password for invalid user oracle from 10.0.0.99 port 60003 ssh2
+Jul 27 10:20:07 server sshd[1236]: Failed password for invalid user oracle from 10.0.0.99 port 60004 ssh2
+Jul 27 10:20:09 server sshd[1236]: Failed password for invalid user oracle from 10.0.0.99 port 60005 ssh2
+Jul 27 10:20:11 server sshd[1236]: Failed password for invalid user oracle from 10.0.0.99 port 60006 ssh2
